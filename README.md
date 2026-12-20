@@ -3,6 +3,7 @@
 **一个酒类百科 · An Alcohol Encyclopedia**
 
 [Alright Peaches Studio 的其它软件和游戏 / More Apps by Alright Peaches Studio](https://steampowered.com)
+
 [Alright Peaches Studio 的 Github 上的其它软件 / More Apps on Github by Alright Peaches Studio](https://github.com)
 
 ---
