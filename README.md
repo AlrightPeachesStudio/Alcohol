@@ -6,6 +6,8 @@
 
 [Alright Peaches Studio 的 Github 上的其它软件 / More Apps on Github by Alright Peaches Studio](https://github.com/AlrightPeachesStudio)
 
+[本软件也可以在 Baidu Pan 下载](https://pan.baidu.com/s/1TQqSzbMtP_5wQc7KKAjR7Q?pwd=6899) 提取码: 6899
+
 ---
 
 ## 简体中文
